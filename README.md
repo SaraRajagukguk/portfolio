@@ -38,3 +38,7 @@ Pada bagian Contact → Profile & Contact, ubah URL GitHub, LinkedIn, Instagram,
 
 ## Project preview images
 Preview images for the D-III TI website, Caldera Resto & Pool, and PosyanduCare are stored in `assets/projects/` and displayed beside their project descriptions in the Portfolio > Projects section.
+
+
+## Versi HTML statis
+Buka `index.html` langsung di browser, atau gunakan VS Code dengan ekstensi Live Server lalu pilih **Open with Live Server**. Versi ini tidak membutuhkan PHP maupun database. Konten dan tautan diubah langsung pada `index.html`; fitur upload foto dan tambah proyek melalui formulir PHP tidak tersedia pada versi statis.
