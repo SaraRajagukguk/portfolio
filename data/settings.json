@@ -1,0 +1,25 @@
+{
+    "name": "Sara Tesalonika Rajagukguk",
+    "role": "Software Quality Assurance",
+    "email": "rajagukguksaratesalonika@gmail.com",
+    "location": "Toba, North Sumatra, Indonesia",
+    "cv": "assets/CV-Sara.pdf",
+    "socials": [
+        {
+            "name": "GitHub",
+            "url": "https://github.com/SaraRajagukguk",
+            "icon": "GH"
+        },
+        {
+            "name": "LinkedIn",
+            "url": "https://www.linkedin.com/in/saratesalonikarajagukguk",
+            "icon": "in"
+        },
+        {
+            "name": "Instagram",
+            "url": "https://www.instagram.com/sarargg__/",
+            "icon": "IG"
+        }
+    ],
+    "photo": "assets/foto.webp"
+}

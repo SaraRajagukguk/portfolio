@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Warehouse Inventory Management Application",
+    "description": "Group final project for the Object-Oriented Programming course. Developed an application to organize and manage warehouse inventory data using object-oriented programming concepts.",
+    "tech": "Object-Oriented Programming · Java · Team Development",
+    "image": "",
+    "url": "https://github.com/SaraRajagukguk/APLIKASI-MANAJEMEN-INVENTARIS-GUDANG_KELOMPOK09-main"
+  },
+  {
+    "title": "Caldera Resto & Pool Web and Mobile Information System",
+    "description": "Integrated web and mobile system for restaurant and pool services, including menu management, gallery, promotions, table reservations, pool ticket reservations, and an administrative dashboard. Contributed to QA testing and UI/UX design.",
+    "tech": "Quality Assurance · UI/UX · Web & Mobile Testing",
+    "image": "assets/projects/caldera-resto-pool.jpg",
+    "url": "https://github.com/SaraRajagukguk/website-dan-mobile-caldera-pool-resto"
+  },
+  {
+    "title": "Offline-First Posyandu Application – PosyanduCare",
+    "description": "Android application for child and parent data management, anthropometric measurements, and growth history. Supports offline recording with local storage and REST API synchronization using DeltaSync.",
+    "tech": "Flutter · Offline-First · REST API · DeltaSync",
+    "image": "assets/projects/posyanducare.jpg",
+    "url": "https://github.com/kennedipane30/TUGASA-AKHIR-18"
+  },
+  {
+    "title": "D-III Information Technology Study Program Website",
+    "description": "Information website for the D-III Information Technology Study Program at Institut Teknologi Del, presenting program profile, vision and mission, curriculum, lecturers, facilities, achievements, and student activities.",
+    "tech": "Web Development · QA Testing · UI/UX",
+    "image": "assets/projects/d3-ti-website.jpg",
+    "url": "https://github.com/SaraRajagukguk/WebD3TI"
+  }
+]
